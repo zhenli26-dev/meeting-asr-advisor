@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+venv/
+
+# 模型与音频缓存
+models/
+*.onnx
+*.wav
+*.mp3
+*.m4a
+
+# 运行时产物
+output/
+benchmark.json
+*.fixed.txt
+glossary_report.md
+glossary.csv
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
